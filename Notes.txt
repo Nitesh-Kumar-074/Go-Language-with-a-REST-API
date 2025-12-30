@@ -1,0 +1,20 @@
+5 reasons to choose Go Language :- 
+
+1. Build time
+2. Fast startup
+3. Performance and efficiency
+4. Concurrency model
+5. Static typing and complication
+
+
+//Commmand
+/* 1. go build 1_HelloWorld\main.go
+   2. ./main
+*/
+
+Or 
+
+go run main.go
+
+
+/If you declare a variable then you must use it else you have to delete it
